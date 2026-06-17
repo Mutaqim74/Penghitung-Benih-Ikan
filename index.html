@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoring Penghitung Benih Ikan</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="top-header">
+            <div class="header-titles">
+                <h1>Halo, Pemantau! <span class="wave">👋</span></h1>
+                <p>Sistem Monitoring Benih Ikan Real-time</p>
+            </div>
+            <div class="header-action">
+                <button id="btn-reset" class="btn btn-pill">
+                    Reset & Bibit Baru <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </header>
+
+        <div class="dashboard">
+            <!-- Card: Jumlah Benih -->
+            <div class="card count-card">
+                <div class="card-header">
+                    <div class="card-icon"><i class="fas fa-calculator"></i></div>
+                    <h3>Total Benih Ikan</h3>
+                </div>
+                <div class="card-body">
+                    <h2 id="fish-count">0</h2>
+                    <p class="trend-text"><i class="fas fa-chart-line"></i> Dihitung secara real-time</p>
+                </div>
+            </div>
+
+            <div class="side-cards">
+                <!-- Card: Status Sistem -->
+                <div class="card status-card" id="status-container">
+                    <div class="card-header">
+                        <div class="card-icon"><i id="status-icon" class="fas fa-power-off"></i></div>
+                        <h3>Status Sistem</h3>
+                    </div>
+                    <div class="card-body">
+                        <h2 id="status-text" class="status-text-val">Menghubungkan...</h2>
+                    </div>
+                </div>
+
+                <!-- Card: Tanggal Masuk Bibit -->
+                <div class="card date-card">
+                    <div class="card-header">
+                        <div class="card-icon"><i class="fas fa-calendar-alt"></i></div>
+                        <h3>Tanggal Masuk Bibit</h3>
+                    </div>
+                    <div class="card-body">
+                        <input type="date" id="stock-date" class="date-picker">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="last-update">
+            Update terakhir: <span id="update-time">-</span>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 Penghitung Benih Ikan - IoT Dashboard</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
